@@ -6,3 +6,4 @@ opencv-python
 joblib
 matplotlib
 tqdm
+seaborn
